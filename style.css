@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: black;
+    color: white;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background-color: black;
+}
+
+.logo {
+    color: red;
+    font-size: 32px;
+    letter-spacing: 2px;
+}
+
+.links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+.links a:hover {
+    color: lightgray;
+}
+
+.signin {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.banner {
+    height: 350px;
+    background: linear-gradient(to right, black, darkred);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 50px;
+}
+
+.banner h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.banner p {
+    margin-bottom: 20px;
+}
+
+.play {
+    width: 130px;
+    padding: 10px;
+    font-size: 16px;
+    background-color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.heading {
+    margin: 30px 40px 10px;
+    font-size: 22px;
+}
+
+.row {
+    display: flex;
+    gap: 15px;
+    padding: 0 40px;
+    overflow-x: auto;
+}
+
+.card {
+    min-width: 180px;
+    height: 250px;
+    border-radius: 6px;
+    display: flex;
+    align-items: flex-end;
+    padding: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.1);
+}
+
+.c1 { background: linear-gradient(red, black); }
+.c2 { background: linear-gradient(blue, black); }
+.c3 { background: linear-gradient(green, black); }
+.c4 { background: linear-gradient(purple, black); }
+.c5 { background: linear-gradient(orange, black); }
+.c6 { background: linear-gradient(teal, black); }
