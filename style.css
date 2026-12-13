@@ -1,82 +1,39 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial, sans-serif;
-}
-body { background-color: black; color: white; }
-.navbar {
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #10131f; color: white; font-family: Arial, sans-serif; }
+
+nav { display: flex; align-items: center; gap: 25px; padding: 15px 40px; }
+nav h1 { color: #ffc933; margin-right: auto; }
+nav a { color: white; text-decoration: none; }
+
+header { padding: 90px 40px; background: linear-gradient(to right, #10131f, #3b4a94); }
+header h2 { font-size: 48px; }
+header p { margin: 15px 0 30px; }
+.button { background: #ffc933; color: black; padding: 12px 20px; border-radius: 5px; text-decoration: none; }
+
+h3 { margin: 25px 40px 0; }
+.row { display: flex; gap: 15px; padding: 20px 40px; overflow-x: auto; }
+.card {
+    min-width: 180px;
+    height: 270px;
+    border-radius: 8px;
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    padding: 15px 40px;
-}
-.logo { color: red; font-size: 32px; letter-spacing: 2px; }
-.links a { color: white; text-decoration: none; margin: 0 15px; }
-.links a:hover { color: lightgray; }
-.banner {
-    height: 350px;
-    background: linear-gradient(to right, black, darkred);
-    display: flex;
-    flex-direction: column;
     justify-content: center;
-    padding-left: 50px;
-    animation: show 1s ease;
-}
-.banner h2 { font-size: 40px; margin-bottom: 10px; }
-.banner p { margin-bottom: 20px; }
-.play {
-    width: 130px;
     padding: 10px;
-    font-size: 16px;
-    background-color: white;
-    border: none;
-    border-radius: 4px;
-    cursor: pointer;
-}
-.heading { margin: 30px 40px 10px; font-size: 22px; }
-.row { display: flex; gap: 15px; padding: 15px 40px; overflow-x: auto; }
-.card {
-    position: relative;
-    flex-shrink: 0;
-    min-width: 180px;
-    height: 250px;
-    border-radius: 6px;
-    display: flex;
-    align-items: flex-end;
-    padding: 12px;
+    text-align: center;
+    font-size: 22px;
     font-weight: bold;
-    cursor: pointer;
-    transition: transform 0.3s;
+    text-shadow: 0 0 6px black;
+    background-size: cover;
+    transition: 0.3s;
 }
-.card:hover { transform: scale(1.1); }
-.card::before {
-    content: attr(data-icon);
-    position: absolute;
-    top: 55px;
-    left: 0;
-    width: 100%;
-    text-align: center;
-    font-size: 70px;
-}
-.c1 { background: linear-gradient(red, black); }
-.c2 { background: linear-gradient(blue, black); }
-.c3 { background: linear-gradient(green, black); }
-.c4 { background: linear-gradient(purple, black); }
-.c5 { background: linear-gradient(orange, black); }
-.c6 { background: linear-gradient(teal, black); }
-dialog {
-    margin: auto;
-    padding: 30px;
-    width: 300px;
-    background: #181818;
-    color: white;
-    border: 1px solid #444;
-    border-radius: 8px;
-    text-align: center;
-}
-dialog[open] { animation: show 0.3s ease; }
-dialog::backdrop { background: rgba(0, 0, 0, 0.7); }
-dialog button { margin: 15px 4px 0; padding: 8px 14px; cursor: pointer; }
-#empty, footer { padding: 30px 40px; color: gray; }
-@keyframes show { from { opacity: 0; transform: translateY(20px); } }
+.card:hover { transform: scale(1.08); }
+
+.red { background-image: var(--poster), linear-gradient(crimson, black); }
+.blue { background-image: var(--poster), linear-gradient(royalblue, black); }
+.green { background-image: var(--poster), linear-gradient(seagreen, black); }
+.purple { background-image: var(--poster), linear-gradient(purple, black); }
+.orange { background-image: var(--poster), linear-gradient(darkorange, black); }
+.teal { background-image: var(--poster), linear-gradient(teal, black); }
+
+footer { padding: 30px 40px; color: gray; }
