@@ -2,6 +2,7 @@
 <html>
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>BingeBox - student project</title>
     <link rel="stylesheet" href="style.css">
 </head>
@@ -16,63 +17,27 @@
     <header>
         <h2>Interstellar</h2>
         <p>Astronauts travel through space to find a new home.</p>
-        <a class="button" href="https://www.youtube.com/results?search_query=Interstellar+trailer">Watch Trailer</a>
+        <a class="button" href="https://www.youtube.com/results?search_query=Interstellar+trailer" target="_blank">▶ Watch Trailer</a>
     </header>
 
     <h3 id="movies">Movies</h3>
     <div class="row">
-        <div class="movie">
-            <img src="images/inception.jpg" alt="Inception poster">
-            <p>Inception</p>
-        </div>
-        <div class="movie">
-            <img src="images/darkknight.jpg" alt="The Dark Knight poster">
-            <p>The Dark Knight</p>
-        </div>
-        <div class="movie">
-            <img src="images/interstellar.jpg" alt="Interstellar poster">
-            <p>Interstellar</p>
-        </div>
-        <div class="movie">
-            <img src="images/endgame.jpg" alt="Avengers Endgame poster">
-            <p>Avengers Endgame</p>
-        </div>
-        <div class="movie">
-            <img src="images/joker.jpg" alt="Joker poster">
-            <p>Joker</p>
-        </div>
-        <div class="movie">
-            <img src="images/titanic.jpg" alt="Titanic poster">
-            <p>Titanic</p>
-        </div>
+        <div class="card red" style="--poster: url('images/inception.jpg')">Inception</div>
+        <div class="card blue" style="--poster: url('images/darkknight.jpg')">The Dark Knight</div>
+        <div class="card green" style="--poster: url('images/interstellar.jpg')">Interstellar</div>
+        <div class="card purple" style="--poster: url('images/endgame.jpg')">Avengers Endgame</div>
+        <div class="card orange" style="--poster: url('images/joker.jpg')">Joker</div>
+        <div class="card teal" style="--poster: url('images/titanic.jpg')">Titanic</div>
     </div>
 
     <h3 id="series">Web Series</h3>
     <div class="row">
-        <div class="movie">
-            <img src="images/stranger.jpg" alt="Stranger Things poster">
-            <p>Stranger Things</p>
-        </div>
-        <div class="movie">
-            <img src="images/moneyheist.jpg" alt="Money Heist poster">
-            <p>Money Heist</p>
-        </div>
-        <div class="movie">
-            <img src="images/breakingbad.jpg" alt="Breaking Bad poster">
-            <p>Breaking Bad</p>
-        </div>
-        <div class="movie">
-            <img src="images/dark.jpg" alt="Dark poster">
-            <p>Dark</p>
-        </div>
-        <div class="movie">
-            <img src="images/squidgame.jpg" alt="Squid Game poster">
-            <p>Squid Game</p>
-        </div>
-        <div class="movie">
-            <img src="images/wednesday.jpg" alt="Wednesday poster">
-            <p>Wednesday</p>
-        </div>
+        <div class="card green" style="--poster: url('images/stranger.jpg')">Stranger Things</div>
+        <div class="card red" style="--poster: url('images/moneyheist.jpg')">Money Heist</div>
+        <div class="card orange" style="--poster: url('images/breakingbad.jpg')">Breaking Bad</div>
+        <div class="card blue" style="--poster: url('images/dark.jpg')">Dark</div>
+        <div class="card teal" style="--poster: url('images/squidgame.jpg')">Squid Game</div>
+        <div class="card purple" style="--poster: url('images/wednesday.jpg')">Wednesday</div>
     </div>
 
     <footer>Student project for learning.</footer>
