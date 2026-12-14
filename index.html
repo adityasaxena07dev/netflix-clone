@@ -1,166 +1,47 @@
-\<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cinevo - student project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-\<html lang="en"> \<head>     \<meta charset="UTF-8">     \<meta name="viewport" content="width=device-width, initial-scale=1.0">     \<title>Netflix | Watch Movies & Series\</title>     \<link rel="stylesheet" href="style.css"> \</head>
-
-\<body>
-
-<nav class="navbar">
-    <h1 class="logo">NETFLIX</h1>
-
-    <div class="nav-links">
-        <a href="#home">Home</a>
+    <nav>
+        <h1>Cinevo</h1>
         <a href="#movies">Movies</a>
-        <a href="#series">TV Shows</a>
-        <a href="#series">My List</a>
-    </div>
+        <a href="#series">Web Series</a>
+    </nav>
 
-    <div class="nav-right">
-        <span>🔍</span>
-        <span>🔔</span>
-        <div class="profile">A</div>
-    </div>
-</nav>
+    <header>
+        <h2>Interstellar</h2>
+        <p>Astronauts travel through space to find a new home.</p>
+        <a class="button" href="https://www.youtube.com/results?search_query=Interstellar+trailer" target="_blank">▶ Watch Trailer</a>
+    </header>
 
-<!-- Hero Section -->
-<header class="hero" id="home">
-
-    <div class="hero-content">
-        <p class="featured">🔥 #1 Trending Today</p>
-
-        <h2>INTERSTELLAR</h2>
-
-        <p class="description">
-            Earth's future has been filled with disasters.
-            A team of astronauts travels beyond this galaxy
-            to discover whether mankind has a future among the stars.
-        </p>
-
-        <div class="hero-buttons">
-            <a class="button play" href="https://www.youtube.com/results?search_query=Interstellar+trailer" target="_blank">
-                ▶ Play
-            </a>
-
-            <a class="button info" href="#movies">
-                ⓘ More Info
-            </a>
-        </div>
-    </div>
-
-</header>
-
-<!-- Movies Section -->
-<section class="content-section" id="movies">
-
-    <h3>Trending Movies <span>›</span></h3>
-
+    <h3 id="movies">Movies</h3>
     <div class="row">
-
-        <div class="card" style="--poster:url('images/inception.jpg')">
-            <div class="card-info">
-                <h4>Inception</h4>
-                <p>⭐ 8.8 | Sci-Fi</p>
-            </div>
-        </div>
-
-        <div class="card" style="--poster:url('images/darkknight.jpg')">
-            <div class="card-info">
-                <h4>The Dark Knight</h4>
-                <p>⭐ 9.0 | Action</p>
-            </div>
-        </div>
-
-        <div class="card" style="--poster:url('images/interstellar.jpg')">
-            <div class="card-info">
-                <h4>Interstellar</h4>
-                <p>⭐ 8.7 | Sci-Fi</p>
-            </div>
-        </div>
-
-        <div class="card" style="--poster:url('images/endgame.jpg')">
-            <div class="card-info">
-                <h4>Avengers Endgame</h4>
-                <p>⭐ 8.4 | Action</p>
-            </div>
-        </div>
-
-        <div class="card" style="--poster:url('images/joker.jpg')">
-            <div class="card-info">
-                <h4>Joker</h4>
-                <p>⭐ 8.3 | Drama</p>
-            </div>
-        </div>
-
-        <div class="card" style="--poster:url('images/titanic.jpg')">
-            <div class="card-info">
-                <h4>Titanic</h4>
-                <p>⭐ 7.9 | Romance</p>
-            </div>
-        </div>
-
+        <div class="card red" style="--poster: url('images/inception.jpg')">Inception</div>
+        <div class="card blue" style="--poster: url('images/darkknight.jpg')">The Dark Knight</div>
+        <div class="card green" style="--poster: url('images/interstellar.jpg')">Interstellar</div>
+        <div class="card purple" style="--poster: url('images/endgame.jpg')">Avengers Endgame</div>
+        <div class="card orange" style="--poster: url('images/joker.jpg')">Joker</div>
+        <div class="card teal" style="--poster: url('images/titanic.jpg')">Titanic</div>
     </div>
-</section>
 
-<!-- Web Series Section -->
-<section class="content-section" id="series">
-
-    <h3>Popular Web Series <span>›</span></h3>
-
+    <h3 id="series">Web Series</h3>
     <div class="row">
-
-        <div class="card" style="--poster:url('images/stranger.jpg')">
-            <div class="card-info">
-                <h4>Stranger Things</h4>
-                <p>⭐ 8.6 | Thriller</p>
-            </div>
-        </div>
-
-        <div class="card" style="--poster:url('images/moneyheist.jpg')">
-            <div class="card-info">
-                <h4>Money Heist</h4>
-                <p>⭐ 8.2 | Crime</p>
-            </div>
-        </div>
-
-        <div class="card" style="--poster:url('images/breakingbad.jpg')">
-            <div class="card-info">
-                <h4>Breaking Bad</h4>
-                <p>⭐ 9.5 | Crime</p>
-            </div>
-        </div>
-
-        <div class="card" style="--poster:url('images/dark.jpg')">
-            <div class="card-info">
-                <h4>Dark</h4>
-                <p>⭐ 8.7 | Mystery</p>
-            </div>
-        </div>
-
-        <div class="card" style="--poster:url('images/squidgame.jpg')">
-            <div class="card-info">
-                <h4>Squid Game</h4>
-                <p>⭐ 8.0 | Thriller</p>
-            </div>
-        </div>
-
-        <div class="card" style="--poster:url('images/wednesday.jpg')">
-            <div class="card-info">
-                <h4>Wednesday</h4>
-                <p>⭐ 8.0 | Fantasy</p>
-            </div>
-        </div>
-
+        <div class="card green" style="--poster: url('images/stranger.jpg')">Stranger Things</div>
+        <div class="card red" style="--poster: url('images/moneyheist.jpg')">Money Heist</div>
+        <div class="card orange" style="--poster: url('images/breakingbad.jpg')">Breaking Bad</div>
+        <div class="card blue" style="--poster: url('images/dark.jpg')">Dark</div>
+        <div class="card teal" style="--poster: url('images/squidgame.jpg')">Squid Game</div>
+        <div class="card purple" style="--poster: url('images/wednesday.jpg')">Wednesday</div>
     </div>
-</section>
 
-<!-- Footer -->
-<footer>
-    <h2 class="footer-logo">NETFLIX</h2>
-    <p>Student Project | Designed for Learning Web Development</p>
-    <p>© 2026 Netflix UI Concept</p>
-</footer>
+    <footer>Student project for learning. Not a real streaming service.</footer>
+    <script src="script.js"></script>
 
-<script src="script.js"></script>
-```
-
-\</body>
-\</html>
+</body>
+</html>
